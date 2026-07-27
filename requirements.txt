@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+moviepy
+openai
+pydantic
+python-multipart
